@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wildberries — Калькулятор</title>
+
+    <!-- Подключаем CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключаем шрифт -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ==================== ТИТУЛЬНЫЙ ЭКРАН ==================== -->
+
+    <section class="hero">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <p class="hero-small">
+                Лабораторная работа №1
+            </p>
+
+            <h1 class="hero-logo">
+                WILDBERRIES
+            </h1>
+
+            <p class="hero-description">
+                Калькулятор на HTML и CSS
+            </p>
+
+            <a href="#calculator" class="hero-button">
+                Открыть калькулятор
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==================== ШАПКА ==================== -->
+
+    <header class="header">
+
+        <div class="logo">
+            WILDBERRIES
+        </div>
+
+        <nav>
+            <a href="#calculator">Калькулятор</a>
+            <a href="#about">О работе</a>
+        </nav>
+
+    </header>
+
+
+    <!-- ==================== ОСНОВНАЯ ЧАСТЬ ==================== -->
+
+    <main class="page">
+
+        <!-- Заголовок -->
+
+        <section class="intro">
+
+            <p class="small-title">
+                Лабораторная работа №1
+            </p>
+
+            <h1>
+                Стильный<br>
+                калькулятор
+            </h1>
+
+            <p class="description">
+                Учебный проект по HTML и CSS
+                в фирменной стилистике Wildberries.
+            </p>
+
+        </section>
+
+
+        <!-- ==================== КАЛЬКУЛЯТОР ==================== -->
+
+        <section id="calculator" class="calculator">
+
+            <!-- Экран калькулятора -->
+
+            <div id="result" class="result">
+                0
+            </div>
+
+
+            <!-- Кнопки -->
+
+            <div class="buttons">
+
+                <button id="btn_op_clear" class="special">C</button>
+                <button id="btn_op_sqrt" class="special">√</button>
+                <button id="btn_op_square" class="special">x²</button>
+                <button id="btn_op_div" class="operator">÷</button>
+
+                <button id="btn_op_abs" class="special">|x|</button>
+                <button id="btn_digit_7">7</button>
+                <button id="btn_digit_8">8</button>
+                <button id="btn_op_mult" class="operator">×</button>
+
+                <button id="btn_digit_4">4</button>
+                <button id="btn_digit_5">5</button>
+                <button id="btn_digit_6">6</button>
+                <button id="btn_op_minus" class="operator">−</button>
+
+                <button id="btn_digit_1">1</button>
+                <button id="btn_digit_2">2</button>
+                <button id="btn_digit_3">3</button>
+                <button id="btn_op_plus" class="operator">+</button>
+
+                <button id="btn_digit_0" class="zero">0</button>
+                <button id="btn_digit_dot">.</button>
+                <button id="btn_op_equal" class="equal">=</button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== ИНФОРМАЦИЯ ==================== -->
+
+        <section id="about" class="about">
+
+            <!-- Цель работы -->
+
+            <div class="about-card">
+
+                <p class="section-label">
+                    ЦЕЛЬ ЛАБОРАТОРНОЙ РАБОТЫ
+                </p>
+
+                <p>
+                    Знакомство с инструментами построения
+                    пользовательских интерфейсов web-сайтов:
+                    <mark>HTML</mark> и <mark>CSS</mark>.
+                    Разработка калькулятора в стилистике маркетплейса <mark>Wildberries</mark>.
+                </p>
+
+            </div>
+
+
+            <!-- Автор и группа -->
+
+            <div class="details">
+
+                <details>
+
+                    <summary>
+                        Автор
+                    </summary>
+
+                    <div class="details-content">
+                        <p>
+                            <strong>ФИО:</strong>
+                            Кольцова А.Ю.
+                        </p>
+                    </div>
+
+                </details>
+
+
+                <details>
+
+                    <summary>
+                        Группа
+                    </summary>
+
+                    <div class="details-content">
+                        <p>
+                            <strong>Группа:</strong>
+                            ИБМ3-54б
+                        </p>
+                    </div>
+
+                </details>
+
+            </div>
+
+
+            <!-- Выпадающий список -->
+
+            <div class="select-block">
+
+                <label for="style-select">
+                    Выберите тему калькулятора
+                </label>
+
+                <select id="style-select">
+
+                    <option value="light">
+                        Светлая (по умолчанию)
+                    </option>
+
+                    <option value="dark">
+                        Тёмная тема
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Кнопки -->
+
+            <div class="actions">
+
+                <button
+                    id="themeButton"
+                    class="action-button"
+                >
+                    Сменить тему
+                </button>
+
+
+                <a
+                    class="action-button"
+                    href="https://github.com/ВАШ_ЛОГИН/ВАШ_РЕПОЗИТОРИЙ"
+                    target="_blank"
+                >
+                    GitHub
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==================== ПОДВАЛ ==================== -->
+
+    <footer class="footer">
+
+        ЛР выполнена: Кольцова А.Ю.
+
+    </footer>
+
+
+    <!-- Подключаем JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
