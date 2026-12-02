@@ -1,0 +1,443 @@
+/* ========================================= */
+/* БАЗОВЫЕ НАСТРОЙКИ */
+/* ========================================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --wb-purple: #cb11ab;
+  --wb-pink: #ff3f6c;
+  --wb-dark: #1a1a1a;
+  --wb-light: #ffffff;
+  --wb-gray: #f4f4f4;
+  --wb-light-gray: #e8e8e8;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: var(--wb-light);
+  color: var(--wb-dark);
+  line-height: 1.6;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* ========================================= */
+/* ТИТУЛЬНЫЙ ЭКРАН */
+/* ========================================= */
+
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, var(--wb-purple) 0%, var(--wb-pink) 100%);
+  color: #fff;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+  padding: 20px;
+}
+
+.hero-small {
+  font-size: 14px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+
+.hero-logo {
+  font-size: 64px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.hero-description {
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 40px;
+}
+
+.hero-button {
+  display: inline-block;
+  padding: 16px 40px;
+  background: #fff;
+  color: var(--wb-purple);
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 30px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hero-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ========================================= */
+/* ШАПКА */
+/* ========================================= */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  transition: background 0.3s ease;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--wb-purple);
+}
+
+.header nav {
+  display: flex;
+  gap: 20px;
+}
+
+.header nav a {
+  text-decoration: none;
+  color: var(--wb-dark);
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.2s;
+}
+
+.header nav a:hover {
+  color: var(--wb-purple);
+}
+
+/* ========================================= */
+/* ОСНОВНАЯ ЧАСТЬ */
+/* ========================================= */
+
+.page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.small-title {
+  font-size: 14px;
+  letter-spacing: 3px;
+  color: var(--wb-purple);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.intro h1 {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 18px;
+  color: #666;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* ========================================= */
+/* КАЛЬКУЛЯТОР */
+/* ========================================= */
+
+.calculator {
+  background: #fff;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  margin-bottom: 60px;
+  transition: background 0.3s ease;
+}
+
+/* Экран */
+.result {
+  background: var(--wb-gray);
+  border-radius: 16px;
+  padding: 24px;
+  font-size: 36px;
+  font-weight: 700;
+  text-align: right;
+  color: var(--wb-dark);
+  margin-bottom: 20px;
+  min-height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  overflow: hidden;
+  white-space: nowrap;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Сетка кнопок */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* Кнопки */
+button {
+  border: none;
+  border-radius: 16px;
+  padding: 18px 0;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  background: var(--wb-gray);
+  color: var(--wb-dark);
+  transition: transform 0.1s ease, background 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* Спецкнопки (С, %, и т.д.) */
+.special {
+  background: var(--wb-pink);
+  color: #fff;
+}
+
+/* Операторы */
+.operator {
+  background: var(--wb-purple);
+  color: #fff;
+}
+
+/* Равно */
+.equal {
+  background: var(--wb-dark);
+  color: #fff;
+}
+
+/* Ноль */
+.zero {
+  grid-column: span 2;
+}
+
+/* ========================================= */
+/* ИНФОРМАЦИЯ */
+/* ========================================= */
+
+.about {
+  background: #fff;
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: background 0.3s ease;
+}
+
+.about-card {
+  background: var(--wb-gray);
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+}
+
+.section-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--wb-purple);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+mark {
+  background: var(--wb-pink);
+  color: #fff;
+  padding: 0 6px;
+  border-radius: 4px;
+}
+
+/* Сворачивающиеся списки */
+.details {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+details {
+  flex: 1;
+  background: var(--wb-gray);
+  padding: 12px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+summary {
+  font-weight: 600;
+  outline: none;
+}
+
+.details-content {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Выпадающий список */
+.select-block {
+  margin-bottom: 20px;
+}
+
+.select-block label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  background: #fff;
+  cursor: pointer;
+}
+
+/* Кнопки действий */
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.action-button {
+  flex: 1;
+  text-align: center;
+  padding: 14px;
+  background: var(--wb-purple);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.action-button:hover {
+  background: var(--wb-pink);
+}
+
+/* ========================================= */
+/* ПОДВАЛ */
+/* ========================================= */
+
+.footer {
+  text-align: center;
+  padding: 40px;
+  color: #888;
+  font-size: 14px;
+}
+
+/* ========================================= */
+/* ТЁМНАЯ ТЕМА */
+/* ========================================= */
+
+body.dark {
+  background: var(--wb-dark);
+  color: #fff;
+}
+
+body.dark .header {
+  background: #2a2a2a;
+}
+
+body.dark .logo, 
+body.dark .header nav a {
+  color: #fff;
+}
+
+body.dark .header nav a:hover {
+  color: var(--wb-pink);
+}
+
+body.dark .calculator,
+body.dark .about {
+  background: #2a2a2a;
+}
+
+body.dark .result {
+  background: #3a3a3a;
+  color: #fff;
+}
+
+body.dark button {
+  background: #3a3a3a;
+  color: #fff;
+}
+
+body.dark .special {
+  background: var(--wb-pink);
+}
+
+body.dark .operator {
+  background: var(--wb-purple);
+}
+
+body.dark .equal {
+  background: #fff;
+  color: var(--wb-dark);
+}
+
+body.dark .about-card,
+body.dark details {
+  background: #3a3a3a;
+}
+
+body.dark select {
+  background: #3a3a3a;
+  color: #fff;
+  border-color: #555;
+}
+
+body.dark .description,
+body.dark .details-content {
+  color: #ccc;
+}
